@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 const fs = require('fs');
 const path = require('path');
 const pdf = require('pdf-parse');

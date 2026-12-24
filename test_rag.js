@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 const { executeRAGPipeline, getUserProfile, checkRBAC } = require('./rag_engine');
 const sqlite3 = require('sqlite3').verbose();
 const path = require('path');

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 const { executeRAGPipeline } = require('./rag_engine');
 
 async function main() {

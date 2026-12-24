@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 // Vercel serverless function handler
 const express = require('express');
 const cors = require('cors');
